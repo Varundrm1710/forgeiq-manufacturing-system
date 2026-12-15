@@ -1,4 +1,4 @@
-# ForgeIQ – Smart Manufacturing & Quality Control System (Team 3)
+# ForgeIQ – Smart Manufacturing & Quality Control System (Group 3)
 
 ForgeIQ is a manufacturing execution and quality management application built to track production orders, raw material inventory, machine activity, quality inspections, defects, and approved finished goods.
 
